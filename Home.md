@@ -1,5 +1,5 @@
 Welcome to the ObshagaSharing wiki!
-ObshagaSharing service
+# ObshagaSharing service
 ***
 
 **ObshagaSharing** is a social service for students to ask about issues needed and spread these among people who live in one university dormitory.
