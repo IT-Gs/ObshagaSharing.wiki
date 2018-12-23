@@ -15,5 +15,5 @@ _The app_ allows students to create a text message with the request about some h
 * It is available to use deadlines for the request to be met
 
 
-##[Read about the usage](https://github.com/IT-Gs/ObshagaSharing/wiki/How-to-use)
+### [Read about the usage](https://github.com/IT-Gs/ObshagaSharing/wiki/How-to-use)
 
