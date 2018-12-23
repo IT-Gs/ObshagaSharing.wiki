@@ -4,7 +4,7 @@ Welcome to the ObshagaSharing wiki!
 
 **ObshagaSharing** is a social service for students to ask about issues needed and spread these among people who live in one university dormitory.
 
-_The app_ allows students to create a text message with the request about some household appliances and utensils or any other other help can be got from others. It is possible to upload photos when replying the request. The chat is available when the request meets the someone who can offer the help. 
+_The app_ allows students to create a text message with the request about some household appliances and utensils or any other other help can be got from others. It is possible to sort by the dormitory (for the more convenient and fast way of getting something).  
 
 
 **Features**
