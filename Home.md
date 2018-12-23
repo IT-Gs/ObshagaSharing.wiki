@@ -9,10 +9,9 @@ _The app_ allows students to create a text message with the request about some h
 
 **Features**
 ***
-
-* The registration is only with special identification code from the study office
+* Now every can find the needed issue in the dormitory she/he lives just using this app!
+* Every person has her/his personal account
 * One can search on the categories of the requests
-* The requests are sorted in accordance with the urgency
 * It is available to use deadlines for the request to be met
 
 
